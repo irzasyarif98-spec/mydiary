@@ -95,11 +95,6 @@ class DatabaseHelper {
     );
   }
 
-  Future<int> deleteAll() async {
-    final db = await database;
-    return await db.delete(tablename);
-  }
-
   Future<void> close() async {
     final db = await database;
     db.close();
